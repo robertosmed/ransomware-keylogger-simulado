@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+# Chaves criptograficas do laboratorio
+ransomware/arquivos_teste/senhas_ficticias.txt
+
+# Registros locais do experimento
+keylogger/registros.txt
+
+# Copias geradas durante os testes
+*.locked
+*.restaurado
